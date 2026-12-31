@@ -1,0 +1,14 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / tool metadata
+.qodo/
+.vscode/
+.idea/
+
+# Local DB dumps / logs / env files
+*.log
+*.bak
+.env
